@@ -11,12 +11,9 @@
 | Repo | About | Status |
 |---|---|---|
 | 📐&nbsp;[Computational&nbsp;Explorations](https://github.com/k-smanis/Computational-Explorations) | Exploring mathematics and computer science through computational experiments. | 🟡&nbsp;In&nbsp;Progress |
-| 📊&nbsp;[GitHub&nbsp;Activity&nbsp;Tracker](https://github.com/k-smanis/GitHub-Activity-Tracker) | A command-line utility for retrieving GitHub user activity. | 🟡&nbsp;In&nbsp;Progress |
+| 🧩&nbsp;[Design Patterns in Python](https://github.com/k-smanis/Design-Patterns-in-Python) | Exploring software design patterns through practical business problems and Python implementations. | 🟡&nbsp;In&nbsp;Progress |
+| 📊&nbsp;[GitHub&nbsp;Activity&nbsp;Tracker](https://github.com/k-smanis/GitHub-Activity-Tracker) | A command-line utility for retrieving GitHub user activity. | 🔵&nbsp;Upcoming |
 | 🧩&nbsp;[DSAs](https://github.com/k-smanis/DSAs) | A collection of algorithm and data structure problems solved in Python. | 🔵&nbsp;Upcoming |
-| 📅&nbsp;FairShift | A constraint-based workforce scheduling application. | 🔵&nbsp;Upcoming |
-| 📚&nbsp;Lore | An AI-powered narrative intelligence engine. | 🔵&nbsp;Upcoming |
-| ⚛️&nbsp;Atomo | A runtime for autonomous, persistent AI agents. | 🔵&nbsp;Upcoming |
-| 🤝&nbsp;Cadre | Infrastructure for multi-agent communication and cooperation. | 🔵&nbsp;Upcoming |
 | 🤖&nbsp;[Tactus](https://github.com/k-smanis/Tactus) | An experimental harness for context and workflow management in software engineering agents. | 🟢&nbsp;Done |
 | ✅&nbsp;[Listo](https://github.com/k-smanis/Listo) | A lightweight full-stack task management application. | 🟢&nbsp;Done |
 | ⚛️&nbsp;[Ion&nbsp;Implantation&nbsp;Modelling](https://github.com/k-smanis/Ion-Implantation-Modelling) | Computational modelling of ion implantation in semiconductors using MATLAB. | 🟢&nbsp;Done |

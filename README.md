@@ -11,13 +11,12 @@
 | Repo | About |
 |---|---|
 | 📐&nbsp;[Computational&nbsp;Explorations](https://github.com/k-smanis/Computational-Explorations) | Exploring mathematics and computer science through computational experiments. |
-| 🧩&nbsp;[Design Patterns in Python](https://github.com/k-smanis/Design-Patterns-in-Python) | Exploring software design patterns through practical business problems and Python implementations. |
-| 📊&nbsp;[GitHub&nbsp;Activity&nbsp;Tracker](https://github.com/k-smanis/GitHub-Activity-Tracker) | A command-line utility for retrieving GitHub user activity. |
-| 🧩&nbsp;[NeetCode](https://github.com/k-smanis/NeetCode) | A collection of algorithm and data structure problems solved in Python. |
 | 🤖&nbsp;[Tactus](https://github.com/k-smanis/Tactus) | An experimental harness for context and workflow management in software engineering agents. |
 | ✅&nbsp;[Listo](https://github.com/k-smanis/Listo) | A lightweight full-stack task management application. |
 | ⚛️&nbsp;[Ion&nbsp;Implantation&nbsp;Modelling](https://github.com/k-smanis/Ion-Implantation-Modelling) | Computational modelling of ion implantation in semiconductors using MATLAB. |
 | 💾&nbsp;[Cache&nbsp;Simulation](https://github.com/k-smanis/Cache-Simulation) | A CPU cache simulator written in C. |
+| 🧩&nbsp;[Design Patterns in Python](https://github.com/k-smanis/Design-Patterns-in-Python) | Exploring software design patterns through practical business problems and Python implementations. |
+| 🧩&nbsp;[NeetCode](https://github.com/k-smanis/NeetCode) | A collection of algorithm and data structure problems solved in Python. |
 
 ## Tech Stack
 

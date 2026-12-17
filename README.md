@@ -8,8 +8,8 @@
 
 ## Featured Software
 
-| Repo | About | Status |
-|---|---|---|
+| Repo | About |
+|---|---|
 | 📐&nbsp;[Computational&nbsp;Explorations](https://github.com/k-smanis/Computational-Explorations) | Exploring mathematics and computer science through computational experiments. |
 | 🧩&nbsp;[Design Patterns in Python](https://github.com/k-smanis/Design-Patterns-in-Python) | Exploring software design patterns through practical business problems and Python implementations. |
 | 📊&nbsp;[GitHub&nbsp;Activity&nbsp;Tracker](https://github.com/k-smanis/GitHub-Activity-Tracker) | A command-line utility for retrieving GitHub user activity. |
